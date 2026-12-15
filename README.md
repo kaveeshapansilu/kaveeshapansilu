@@ -1,6 +1,6 @@
 ### hey, pansilu here.
 
-working on ontologies, computational reasoning, and knowledge-driven architectures.
+working on ontologies, computational reasoning, and knowledge driven architectures.
 
 making machines make sense of things.
 
